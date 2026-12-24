@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+# MichiMix Factory – Aplicación de gestión de fábrica
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación móvil en desarrollo que forma parte del ecosistema de herramientas de gestión de MichiMix.
 
-## Get started
+El proyecto está destinado a incorporar funcionalidades para acompañar y organizar procesos internos de fábrica. Sus módulos y flujos se encuentran en etapa de implementación.
 
-1. Install dependencies
+## Objetivo
 
-   ```bash
-   npm install
-   ```
+Construir una herramienta móvil que permita centralizar información y facilitar la gestión de actividades vinculadas al entorno de producción.
 
-2. Start the app
+## Tecnologías
 
-   ```bash
-   npx expo start
-   ```
+- React Native
+- Expo SDK 54
+- React
+- TypeScript
+- Expo Router
+- React Native Web
 
-In the output, you'll find options to open the app in a
+## Ejecutar el proyecto
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Requisitos: Node.js y npm.
 
 ```bash
-npm run reset-project
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Desde Expo CLI se puede abrir el proyecto en un dispositivo compatible o emulador, según la configuración disponible.
 
-## Learn more
+## Estado
 
-To learn more about developing your project with Expo, look at the following resources:
+En desarrollo. Las funcionalidades todavía están siendo implementadas, por lo que este repositorio no representa una versión final del producto.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Desarrollo
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Proyecto desarrollado individualmente por Nahuel Vera, con asistencia de herramientas de inteligencia artificial durante el análisis, la implementación y la resolución de problemas.
